@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 
 # The entry line: 81 characters, 81 bytes in UTF-8; the brief allows 1-200.
+# Verified by running main.py: entry.txt matches LINE exactly, no trailing newline.
 LINE = 'BITCOIN PRONOUNCED DEAD AT $46,000; HODLERS BLAME THE MOON, MOON DECLINES COMMENT'
 
 
