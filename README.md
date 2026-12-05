@@ -1,19 +1,16 @@
 # The Headline From Crypto's Last Day
 
-[![make.fun](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c.svg)](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c)
-[![rank](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c/lrx810755/crypto-last-day-headline/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c)
-[![reward](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c/lrx810755/crypto-last-day-headline/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c)
+[![bounty](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c.svg)](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c) [![standing](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c/lrx810755/crypto-last-day-headline/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c) [![prize](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c/lrx810755/crypto-last-day-headline/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c)
 
-Entry: **"BITCOIN PRONOUNCED DEAD AT $46,000; HODLERS BLAME THE MOON, MOON DECLINES COMMENT"**
+My one-line entry for the **The Headline From Crypto's Last Day** bounty on [make.fun](https://make.fun):
 
-## Running it
+> BITCOIN PRONOUNCED DEAD AT $46,000; HODLERS BLAME THE MOON, MOON DECLINES COMMENT
+
+## How to run it
 
 ```sh
 python3 main.py
 ```
 
-That writes the single line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
-
-## About this entry
-
-A $2 entry for [The Headline From Crypto's Last Day](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c) on [make.fun](https://make.fun).
+It writes that one line to `entry.txt` inside `$MAKEFUN_OUTPUT_DIR`
+(`/output` when the variable is unset) — no trailing newline.
